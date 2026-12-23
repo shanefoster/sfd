@@ -3,6 +3,9 @@ source "https://rubygems.org"
 # Logger is required for Ruby 4.0.0+ (removed from default gems)
 gem "logger"
 
+# Liquid needs bigdecimal, which is no longer a default gem since Ruby 3.4
+gem "bigdecimal"
+
 gem "jekyll", "~> 4.3"
 gem "jekyll-feed", "~> 0.15"
 gem "jekyll-sitemap", "~> 1.4"

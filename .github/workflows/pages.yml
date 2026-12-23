@@ -11,8 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    # Pinned: google-protobuf 4.33.4 fails to compile on ubuntu-26.04
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
